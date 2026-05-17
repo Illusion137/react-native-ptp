@@ -1,0 +1,30 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "reactnativeptp"
+  ],
+  "ios": {
+    "iosModuleName": "ReactNativePtp"
+  },
+  "android": {
+    "androidNamespace": [
+      "reactnativeptp"
+    ],
+    "androidCxxLibName": "ReactNativePtp"
+  },
+  "autolinking": {
+    "ReactNativePtp": {
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "HybridPTP"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "HybridPTP"
+      }
+    }
+  },
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
