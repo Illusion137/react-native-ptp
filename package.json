@@ -12,6 +12,8 @@
     "clean": "git clean -dfX",
     "release": "semantic-release",
     "build": "npm run typecheck && bob build",
+    "prepare": "bob build",
+    "prepack": "npm run build",
     "codegen": "nitrogen --logLevel=\"debug\" && npm run build && node post-script.js"
   },
   "keywords": [
